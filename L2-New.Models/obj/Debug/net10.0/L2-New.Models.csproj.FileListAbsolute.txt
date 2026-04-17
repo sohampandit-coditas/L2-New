@@ -1,0 +1,25 @@
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\bin\Debug\net10.0\L2-New.Models.deps.json
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\bin\Debug\net10.0\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\bin\Debug\net10.0\L2-New.Models.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.csproj.AssemblyReference.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.AssemblyInfoInputs.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.AssemblyInfo.cs
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.csproj.CoreCompileInputs.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.sourcelink.json
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\refint\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.Models\obj\Debug\net10.0\ref\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\bin\Debug\net10.0\L2-New.Models.deps.json
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\bin\Debug\net10.0\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\bin\Debug\net10.0\L2-New.Models.pdb
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.csproj.AssemblyReference.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.AssemblyInfoInputs.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.AssemblyInfo.cs
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.csproj.CoreCompileInputs.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\refint\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\L2-New.Models.pdb
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.Models\obj\Debug\net10.0\ref\L2-New.Models.dll

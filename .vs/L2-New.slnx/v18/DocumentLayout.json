@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\views\\task\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\views\\task\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{73190A85-B1CF-F596-79C9-592AA1E362FF}|L2-New.DataAccess\\L2-New.DataAccess.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new.dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{73190A85-B1CF-F596-79C9-592AA1E362FF}|L2-New.DataAccess\\L2-New.DataAccess.csproj|solutionrelative:l2-new.dataaccess\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB7E26F-1CB3-D699-3417-9310F6C1A887}|L2-New.Models\\L2-New.Models.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new.models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB7E26F-1CB3-D699-3417-9310F6C1A887}|L2-New.Models\\L2-New.Models.csproj|solutionrelative:l2-new.models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\scaffoldingreadme.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\views\\category\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\views\\task\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\views\\task\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\controllers\\taskcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\views\\task\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\views\\task\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new\\views\\task\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5845501B-7066-9E59-5A83-CFD38839F1D2}|L2-New\\L2-New.csproj|solutionrelative:l2-new\\views\\task\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7FB7E26F-1CB3-D699-3417-9310F6C1A887}|L2-New.Models\\L2-New.Models.csproj|c:\\users\\coditas-admin\\source\\repos\\l2-new\\l2-new.models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7FB7E26F-1CB3-D699-3417-9310F6C1A887}|L2-New.Models\\L2-New.Models.csproj|solutionrelative:l2-new.models\\taskitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Edit.cshtml",
+              "RelativeDocumentMoniker": "L2-New\\Views\\Task\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Edit.cshtml",
+              "RelativeToolTip": "L2-New\\Views\\Task\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T12:02:36.344Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New.DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "L2-New.DataAccess\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New.DataAccess\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "L2-New.DataAccess\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:27:57.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New.Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "L2-New.Models\\ApplicationUser.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New.Models\\ApplicationUser.cs",
+              "RelativeToolTip": "L2-New.Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:27:21.979Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Program.cs",
+              "RelativeDocumentMoniker": "L2-New\\Program.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Program.cs",
+              "RelativeToolTip": "L2-New\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:18:41.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScaffoldingReadMe.txt",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\ScaffoldingReadMe.txt",
+              "RelativeDocumentMoniker": "L2-New\\ScaffoldingReadMe.txt",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\ScaffoldingReadMe.txt",
+              "RelativeToolTip": "L2-New\\ScaffoldingReadMe.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-04-17T12:20:28.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Category\\Delete.cshtml",
+              "RelativeDocumentMoniker": "L2-New\\Views\\Category\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Category\\Delete.cshtml",
+              "RelativeToolTip": "L2-New\\Views\\Category\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T12:15:03.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Delete.cshtml",
+              "RelativeDocumentMoniker": "L2-New\\Views\\Task\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Delete.cshtml",
+              "RelativeToolTip": "L2-New\\Views\\Task\\Delete.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABkAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T12:14:49.446Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TaskController.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Controllers\\TaskController.cs",
+              "RelativeDocumentMoniker": "L2-New\\Controllers\\TaskController.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Controllers\\TaskController.cs",
+              "RelativeToolTip": "L2-New\\Controllers\\TaskController.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAwwFcAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T12:01:53.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Index.cshtml",
+              "RelativeDocumentMoniker": "L2-New\\Views\\Task\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Index.cshtml",
+              "RelativeToolTip": "L2-New\\Views\\Task\\Index.cshtml",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAAACUAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:58:33.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Create.cshtml",
+              "RelativeDocumentMoniker": "L2-New\\Views\\Task\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New\\Views\\Task\\Create.cshtml",
+              "RelativeToolTip": "L2-New\\Views\\Task\\Create.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAADIAAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-17T11:53:57.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TaskItem.cs",
+              "DocumentMoniker": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New.Models\\TaskItem.cs",
+              "RelativeDocumentMoniker": "L2-New.Models\\TaskItem.cs",
+              "ToolTip": "C:\\Users\\Coditas-Admin\\source\\repos\\L2-New\\L2-New.Models\\TaskItem.cs",
+              "RelativeToolTip": "L2-New.Models\\TaskItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-17T11:43:03.926Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+﻿@using L2_New.Models
+@model List<TaskItem>
+<div class="container">
+    <div class="row-pt-4 pb-3">
+        <div class="col-6">
+            <h2 class="text-primary">Task List</h2>
+        </div>
+        <div class="col-6" text-end>
+            <a asp-controller="Task" asp-action="Create" class="btn btn-primary">
+                <i class="bi bi-plus-circle-dotted"></i>Create New Task
+            </a>
+        </div>
+    </div>
+
+    <table class="table table-bordered table-striped">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Category ID</th>
+                <th>Description</th>
+                <th>Due Date</th>
+                <th>Priority</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var task in Model)
+            {
+                <tr>
+                    <td>@task.Id</td>
+                    <td>@task.Title</td>
+                    <td>@task.CategoryId</td>
+                    <td>@task.Description</td>
+                    <td>@task.DueDate</td>
+                    <td>@task.Priority</td>
+                    <td>
+                        <a asp-controller="Task" asp-action="Edit" asp-route-id="@task.Id" class="btn btn-primary">Edit</a>
+                        <a asp-controller="Task" asp-action="Delete" asp-route-id="@task.Id" class="btn btn-danger">Delete</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

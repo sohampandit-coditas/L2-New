@@ -1,0 +1,35 @@
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.deps.json
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.runtimeconfig.json
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.Models.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.AssemblyInfo.cs
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.sourcelink.json
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.D.25A83D17.Up2Date
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\refint\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.pdb
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.genruntimeconfig.cache
+C:\Users\Coditas-Admin\source\repos\.NET MVC\L2-New\L2-New.DataAccess\obj\Debug\net10.0\ref\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.deps.json
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.runtimeconfig.json
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.DataAccess.pdb
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.Models.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\bin\Debug\net10.0\L2-New.Models.pdb
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.csproj.AssemblyReference.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.AssemblyInfoInputs.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.AssemblyInfo.cs
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.D.25A83D17.Up2Date
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\refint\L2-New.DataAccess.dll
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.pdb
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\L2-New.DataAccess.genruntimeconfig.cache
+C:\Users\Coditas-Admin\source\repos\L2-New\L2-New.DataAccess\obj\Debug\net10.0\ref\L2-New.DataAccess.dll

@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="L2-New.DataAccess/L2-New.DataAccess.csproj" />
+  <Project Path="L2-New.Models/L2-New.Models.csproj" />
+  <Project Path="L2-New/L2-New.csproj" />
+</Solution>
